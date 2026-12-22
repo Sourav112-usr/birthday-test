@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f5">
+<title>Happy Birthday, Priyanshi! 🎀</title>
+<style>
+:root{--pink:#ff6f9f;--rose:#ffe0eb;--ink:#62384d;--cream:#fff9f5;--lav:#eee7ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;color:var(--ink);background:radial-gradient(circle at 10% 10%,#fff 0 3px,transparent 4px),linear-gradient(135deg,#fff1f6,#fff8ef 55%,#f5efff);overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0}
+.floaties{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.floaties span{position:absolute;bottom:-50px;opacity:.55;animation:floatUp linear infinite;font-size:22px}
+@keyframes floatUp{to{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+.wrap{position:relative;z-index:1;width:min(920px,92vw);margin:auto;padding:28px 0 50px}
+.topline{text-align:center;letter-spacing:.15em;text-transform:uppercase;font-size:.72rem;color:#b56c89}
+.card{background:#ffffffd9;border:1px solid #fff;box-shadow:0 18px 55px #bd789329;border-radius:30px;padding:clamp(24px,5vw,54px);text-align:center;backdrop-filter:blur(10px)}
+.hero{min-height:74vh;display:grid;place-items:center}
+.kicker{display:inline-block;background:#fff0f5;color:#c14f7b;border-radius:99px;padding:9px 16px;font-size:.82rem}
+h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(2.6rem,8vw,5.5rem);line-height:1.02;margin:22px 0 12px;color:#b94776}
+h2{font-family:Georgia,serif;font-weight:500;font-size:clamp(2rem,5vw,3.1rem);color:#b94776;margin:8px 0 16px}
+.subtitle{font-size:1.08rem;line-height:1.8;max-width:600px;margin:0 auto;color:#80556a}
+.heart{font-size:3rem;display:block;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.16)}}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{padding:13px 22px;border-radius:99px;background:linear-gradient(120deg,#ff79a7,#f4a2c0);color:white;box-shadow:0 8px 20px #e77b9b40;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:saturate(1.1)}
+.btn.secondary{background:#fff0f5;color:#b94776;box-shadow:none;border:1px solid #ffd2e1}
+.page{display:none;animation:appear .45s ease}.page.active{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.section{margin:26px 0}.note{background:#fff7fa;border:1px dashed #f4aac4;border-radius:22px;padding:22px;line-height:1.85;text-align:left;white-space:pre-line}
+.photo-area{border:2px dashed #f0a8c1;border-radius:24px;padding:22px;background:#fff9fc}
+.photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px}
+.photo-card{margin:0;background:#fff;border:1px solid #ffe0eb;border-radius:22px;padding:9px;box-shadow:0 8px 22px #9b5c6b18;transform:rotate(-1deg);transition:transform .25s,box-shadow .25s}
+.photo-card:nth-child(2){transform:rotate(1.2deg)}.photo-card:nth-child(3){transform:rotate(-.5deg)}
+.photo-card:hover{transform:translateY(-5px) rotate(0);box-shadow:0 14px 28px #9b5c6b26}
+.photo-card img{display:block;width:100%;height:300px;object-fit:cover;object-position:center;border-radius:15px}
+.photo-card figcaption{padding:11px 5px 5px;font-family:Georgia,serif;color:#a34f74;font-size:.98rem}
+@media(max-width:620px){.photo-grid{grid-template-columns:1fr}.photo-card img{height:auto;max-height:440px;object-fit:contain;background:#fff7fa}}
+.small{font-size:.88rem;color:#987184}.progress{display:flex;justify-content:center;gap:7px;margin:20px 0}
+.dot{width:8px;height:8px;border-radius:50%;background:#f4c5d6}.dot.on{background:#d65d8a;width:22px;border-radius:9px}
+.footer{text-align:center;margin-top:22px;color:#a8798e;font-size:.85rem}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="floaties" id="floaties"></div>
+<main class="wrap">
+  <div class="topline">A little website made with a lot of love ✨</div>
+  <section class="hero page active" id="p0">
+    <div class="card">
+      <span class="heart">💗</span>
+      <span class="kicker">Today is all about you, Priyanshi</span>
+      <h1>Happy Birthday<br>Priyanshi!</h1>
+      <p class="subtitle">Here's a tiny corner of the internet filled with smiles, memories, and all the little things that make you wonderfully YOU.</p>
+      <div class="actions"><button class="btn" onclick="go(1)">Open your surprise 🎀</button></div>
+      <p class="small">Made just for you · with lots of friendship</p>
+    </div>
+  </section>
+
+  <section class="page" id="p1">
+    <div class="card">
+      <span class="heart">🌷</span><h2>To an amazing friend</h2>
+      <p class="subtitle">Some people make life brighter just by being in it — and you're definitely one of them!</p>
+      <div class="section note">You make ordinary days feel special, silly moments feel unforgettable, and life feel a little more beautiful.
+
+I hope this year brings you the kind of happiness you give to everyone around you. Keep smiling, keep shining, and never forget how loved you are. 💞</div>
+      <div class="actions"><button class="btn secondary" onclick="go(0)">← Start</button><button class="btn" onclick="go(2)">Our friendship memories 📸</button></div>
+    </div>
+  </section>
+
+  <section class="page" id="p2">
+    <div class="card">
+      <span class="heart">📷</span><h2>Our friendship memories</h2>
+      <p class="subtitle">A tiny gallery of moments worth keeping forever.</p>
+      <div class="section photo-area">
+        <label class="btn secondary" for="photos">＋ Add our photos</label>
+        <input class="hidden" id="photos" type="file" accept="image/*" multiple>
+        <p class="small">Choose the pictures you want to include. They stay in this browser and are not uploaded anywhere.</p>
+        <div class="photo-grid" id="gallery">
+          <figure class="photo-card"><img src="photos/priyanshi-1.webp" alt="Priyanshi smiling in a blue outfit"><figcaption>A little mystery, a lot of charm 💙</figcaption></figure>
+          <figure class="photo-card"><img src="photos/priyanshi-2.webp" alt="Priyanshi in a colourful traditional outfit"><figcaption>Elegance with her own sparkle ✨</figcaption></figure>
+          <figure class="photo-card"><img src="photos/priyanshi-3.webp" alt="Priyanshi smiling outdoors with a flower in her hair"><figcaption>That smile deserves its own sunshine 🌺</figcaption></figure>
+        </div>
+      </div>
+      <div class="actions"><button class="btn secondary" onclick="go(1)">← Back</button><button class="btn" onclick="go(3)">One last thing 💌</button></div>
+    </div>
+  </section>
+
+  <section class="page" id="p3">
+    <div class="card">
+      <span class="heart">🎂</span><h2>One last thing…</h2>
+      <p class="subtitle">May this new chapter bring you countless reasons to smile, exciting adventures, and beautiful memories with the people who make you happiest.</p>
+      <div class="section note" style="text-align:center">Happy Birthday, Priyanshi! 🎉
+
+May your days be full of laughter, your dreams find their way to you, and your heart always feel safe, happy, and loved.
+
+Stay happy, keep shining, and never stop being YOU! 🌸💗</div>
+      <div class="actions"><button class="btn secondary" onclick="go(2)">← Memories</button><button class="btn" onclick="celebrate()">Make a wish ✨</button></div>
+      <p class="small" id="wish"></p>
+    </div>
+  </section>
+  <div class="progress" id="progress"><span class="dot on"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+  <div class="footer">A little birthday surprise, just for you ♡</div>
+</main>
+<script>
+const floaties=document.getElementById('floaties');
+['♡','✦','💕','🌸','✨'].forEach((s,i)=>{for(let j=0;j<4;j++){let e=document.createElement('span');e.textContent=s;e.style.left=Math.random()*100+'%';e.style.animationDuration=(9+Math.random()*10)+'s';e.style.animationDelay=(-Math.random()*15)+'s';e.style.fontSize=(14+Math.random()*18)+'px';floaties.appendChild(e)}});
+let current=0;
+function go(n){current=n;document.querySelectorAll('.page').forEach((p,i)=>p.classList.toggle('active',i===n));document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('on',i===n));window.scrollTo({top:0,behavior:'smooth'})}
+document.getElementById('photos').addEventListener('change',e=>{const gallery=document.getElementById('gallery');document.getElementById('empty')?.remove();[...e.target.files].forEach(file=>{if(!file.type.startsWith('image/'))return;const img=document.createElement('img');img.alt='A memory';img.src=URL.createObjectURL(file);gallery.appendChild(img)})});
+function celebrate(){document.getElementById('wish').textContent='Wish made? Then it is already on its way. 💫';for(let i=0;i<28;i++){const e=document.createElement('span');e.textContent=['💖','✨','🎉','🌸'][i%4];e.style.cssText=`position:fixed;left:${Math.random()*100}vw;top:${Math.random()*100}vh;font-size:24px;z-index:9;pointer-events:none;transition:transform 1.5s,opacity 1.5s`;document.body.appendChild(e);requestAnimationFrame(()=>{e.style.transform=`translateY(-120px) rotate(${Math.random()*180}deg)`;e.style.opacity=0});setTimeout(()=>e.remove(),1600)}}
+</script>
+</body>
+</html>
